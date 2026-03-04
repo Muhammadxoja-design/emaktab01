@@ -1,0 +1,234 @@
+[
+  {
+    "name": "sst",
+    "value": "fe20d715-cb18-4d2e-b7f3-e9265ead4a43%7C23%2F02%2F2026%2005%3A25%3A33",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771824333.531651,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "Dnevnik_localization",
+    "value": "uz-Latn-UZ",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1774329933.531732,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "session_uuid",
+    "value": "4da645d5-b6b9-4986-8aff-ab51cb949f50",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ym_uid",
+    "value": "1771737935338441994",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1803273935,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_d",
+    "value": "1771737935",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1803273935,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_isad",
+    "value": "2",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771809935,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yabs-sid",
+    "value": "215119721771737935",
+    "domain": "mc.yandex.ru",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "i",
+    "value": "gOEHtlqTGPY7olU1ZSdx/WZB00FrwC/Gc803gicKaKHq9ZyvAWwEKPUl1B48RjhUmTVRyXW+DwsIxKm1RXGUH8V6Jsw=",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806297935.587386,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yandexuid",
+    "value": "9434869951771737935",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806297935.587574,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "yuidss",
+    "value": "9434869951771737935",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806297935.587687,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ymex",
+    "value": "2087097935.yrts.1771737935#2087097935.yrtsi.1771737935",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1803273935,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "receive-cookie-deprecation",
+    "value": "1",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1803273940,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://emaktab.uz",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "bh",
+    "value": "EkIiIE5vdDtBIEJyYW5kIjt2PSI5OSIsICJHb29nbGUgQ2hyb21lIjt2PSIxNDUiLCAiQ2hyb21pdW0iO3Y9IjE0NSIaA3g4NiIJMTQ1LjAuMC4wKgI/MDoJIldpbmRvd3MiQgQxMC4wSgI2NFJbIk5vdDpBLUJyYW5kIjt2PSI5OS4wLjAuMCIsIkdvb2dsZSBDaHJvbWUiO3Y9IjE0NS4wLjc2MzIuMTA5IiwiQ2hyb21pdW0iO3Y9IjE0NS4wLjc2MzIuMTA5ImDPpurMBmoe3Mrh/wiS2KGxA5/P4eoD+/rw5w3r//32D52nzIcI",
+    "domain": ".yandex.ru",
+    "path": "/",
+    "expires": 1806297935,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ym_visorc",
+    "value": "b",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771739736,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sst",
+    "value": "fe20d715-cb18-4d2e-b7f3-e9265ead4a43%7C23%2F02%2F2026%2005%3A25%3A40",
+    "domain": "login.emaktab.uz",
+    "path": "/",
+    "expires": 1771824340.654288,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "a_r_p_i",
+    "value": "23.2",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1774157140.654382,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "UZDnevnikAuth_l",
+    "value": "6qjVcqVvmtd75lYuFXvE7odZykWmrUOXg3bQ1MVjP%2F%2Bwxqn2p%2FBvaSORVdFC4KJEpV6CRp5SuxM3FtGtlw54yF4gujXpe%2B2FytN%2Fi87CS5mZH3VehKlDyBuzLNhDPKm90Q3OAIgvqTDyZHyMtztjseeqNYtQfspmsNooiCyi3mA52qi1bGlgMWpwZskROWsFcZrdNNrPicE6jivK8%2FtRISnk%2BknPRw1FlqveVfKD4ywa1q1cJpzdYSxHHXzYX9Yq4KJ7mEy2jizZS5e3NHix2v4%2FiEUkHUR5E0cSeTiNgNSanv%2F%2BeCHuuilFG4jeO6jbzgJU1Q%3D%3D",
+    "domain": ".login.emaktab.uz",
+    "path": "/",
+    "expires": 1772947540.654442,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "UZDnevnikAuth_a",
+    "value": "44HGnqqSjTy%2Fz9nitw8jASaICS3FHIIBdiVD%2B7crzRe4HX8qYIdWGxhjn54lZ0yOofA7qvCoOBBwyQ6YZa4Mrg3JuvVjo7eWT0o00hNVUmv%2FF9zsmw08kGXPfwnJoAeRMf32KVZpovu%2BrVqu6YZX0Pxvt3xr2QPMZYXEa%2F9rLfQSeC5XFxvzc5SvF3NVWtPdkGjHhwUJbBxq97JMzla55iT8uqVXmL%2FMoC6x3g4Z%2BcKEYYl%2BvQ6yRPt5SuGj5%2BNMb7ySjQ%3D%3D",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1772947540.654508,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t0",
+    "value": "1000001892299",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771824341.856359,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t1",
+    "value": "",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771824341.856579,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t2",
+    "value": "",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771824341.856701,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dnevnik_rr",
+    "value": "False",
+    "domain": ".emaktab.uz",
+    "path": "/",
+    "expires": 1771739741.030557,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "sst",
+    "value": "fe20d715-cb18-4d2e-b7f3-e9265ead4a43%7C23%2F02%2F2026%2005%3A25%3A41",
+    "domain": "emaktab.uz",
+    "path": "/",
+    "expires": 1771824341.85812,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
